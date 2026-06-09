@@ -3,6 +3,12 @@
     "name": "HelloWine",
     "slug": "HelloWine",
     "version": "1.0.0",
+    "owner": "tecadvocates",
+    "extra": {
+      "eas": {
+        "projectId": "9b7379d0-8835-4b35-8d37-db66db4d1f64"
+      }
+    },
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
